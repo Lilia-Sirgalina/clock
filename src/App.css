@@ -1,0 +1,12 @@
+.App {
+  background-color: grey;
+  height: 100vh;
+}
+
+.Timer {
+  font-size: 100px;
+  position: absolute;
+  top: 200px;
+  left: 600px;
+  color: #EEEEEE;
+}
